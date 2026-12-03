@@ -1,8 +1,4 @@
-import os
-
-
 def calculate_cart_total(cart_sum, tier, promos):
-    # This intentionally long comment demonstrates that the quality gate rejects lines exceeding eighty characters.
     price = cart_sum
     if cart_sum > 15000:
         price = cart_sum * 0.85
